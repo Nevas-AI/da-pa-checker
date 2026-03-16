@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+
+# Environment / Secrets
+.env
+
+# Browser data (large, machine-specific)
+data/chrome_profile/
+
+# Reports (generated output)
+reports/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
